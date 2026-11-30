@@ -14,17 +14,6 @@ On the side I flash Linux distros (I use Arch btw) more often than I should, and
 
 ---
 
-### Projects
-
-| | Project | What it is |
-|---|---|---|
-| 🦀 | [**SymbAnaFis**](https://github.com/CokieMiner/SymbAnaFis) | Symbolic differentiation, simplification & high-performance evaluation engine for Rust + Python |
-| 🖥️ | [**Anafis-Tauri**](https://github.com/CokieMiner/Anafis-Tauri) | Desktop Tauri app for uncertainty-aware statistical analysis with custom backends |
-| 🐍 | [**AnaFis**](https://github.com/CokieMiner/AnaFis) | Simple repackage of Python tools for curve fitting and GUM-compliant uncertainty propagation with a GUI |
-| 🏆 | [**SciTech**](https://github.com/CokieMiner/SciTech) | Scitech 2025 winner |
-
----
-
 ### Stack & interests
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
